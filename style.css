@@ -1,0 +1,166 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Roboto", sans-serif;
+
+}
+
+body {
+    background-image: url("./assets/background.jpeg");
+    display: flex;
+    flex-direction: column;
+    gap: 150px;
+
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 50px;
+    background-color: #000000;
+}
+
+.logo-netflix {
+    width: 100px;
+}
+
+.botao-entrar {
+    padding: 5px 15px;
+    background-color: #ff0000;
+    color: #ffffff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+
+}
+.botao-entrar:hover{
+    opacity: 0.8;
+}
+
+.botao-entrar:active{
+    opacity: 0.6;
+}
+.container-principal{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: #ffffff;
+    line-height: 50px;
+    
+}
+
+.titulo{
+    font-size: 50px;
+    width: 500px;
+    text-align: center;
+}
+
+.assista-cancele{
+    font-size: 20px;
+}
+
+.informe-email{
+    font-size: 15px;
+}
+
+.input-button{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+
+}
+
+.input-email{
+    width: 400px;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+}
+
+.button-vamos-la{
+    width: 110px;
+    padding: 10px;
+    background-color: #ff0000;
+    border: none;
+    color: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.button-vamos-la:hover{
+    opacity: 0.8;
+}
+
+.button-vamos-la:active{
+    opacity: 0.6;
+}
+.button-vamos-la>img{
+    width: 5px;
+    
+}
+.container-rodape{
+    background-color: #000000;
+    padding: 60px 0;
+    border-top: 10px solid #303030;
+}
+
+.perguntas-frequentes{
+    color: #ffffff;
+    text-align: center;
+    font-size: 35px;
+    margin-bottom: 20px;
+}
+
+.botao-pergunta{
+    width: 600px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    background-color: #303030;
+    color: #ffffff;
+    padding: 15px;
+    border: none;
+    text-align: left;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.imagem-rotacao{
+    width: 10px;
+    float: right;
+    margin-top: 4px;
+    transform: rotate(45deg);
+    transition: 0.5s;
+    
+} 
+
+.respostas-frequentes{
+    background-color: #303030;
+    width: 600px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 4px;
+    color: #ffffff;
+    font-size: 13px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 20px;
+    display: none;
+
+}
+
+.texto-resposta{
+    font-size: 15px;
+    font-weight: 300;
+}
